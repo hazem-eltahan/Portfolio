@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-200">
+
+    <div id="navbar" class="flex justify-between p-7 bg-orange-500">
+        <div>
+            <p class="text-gray-700 font-bold text-xl">Hazem Eltahan</p>
+        </div>
+
+        <div class="text-gray-700 font-bold text-[15px] hidden sm:block">
+
+            <a class="p-3" href="#aboutme">About</a>
+            <a class="p-3" href="#projects  ">Projects</a>
+            <a class="p-3" href="#contacts">Contacts</a>
+        </div>
+    </div>
+
+
+    <div class="relative grid grid-cols-1 sm:grid-cols-2 items-center h-[500px] sm:min-h-screen">
+
+        <div class="p-7 sm:p-10 lg:p-16 space-y-6">
+            <p class="font-bold text-xl sm:text-2xl text-orange-500">.NET DEVELOPER</p>
+            <h1 class="font-bold text-3xl sm:text-5xl lg:text-7xl text-gray-700">
+                Hello, my name is Hazem Eltahan
+            </h1>
+            <p class="text-gray-700 text-base sm:text-lg lg:text-xl">
+                I build powerful backend systems with .NET and C#.
+                Passionate about clean architecture, efficient APIs, and solving real-world problems through code.
+            </p>
+            <div class="flex flex-wrap gap-3">
+                <a href="#projects"
+                    class="bg-orange-500 text-white border rounded-md p-2 font-semibold hover:opacity-90">
+                    Projects
+                </a>
+                <a target="_blank" href="https://www.linkedin.com/in/hazem-eltahan/"
+                    class="bg-white text-gray-700 border rounded-md p-2 font-semibold hover:opacity-90">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+
+
+        <div class="hidden sm:flex justify-end absolute top-0 right-0">
+            <img src="Hazem.png" alt="Hazem Eltahan"
+                class="w-48 sm:w-[400px] md:w-[500px] lg:w-[700px] h-auto object-contain">
+        </div>
+    </div>
+
+
+    <div class="p-15">
+        <p id="aboutme" class="text-center text-gray-700 font-bold text-3xl -mt-30">About Me </p>
+        <br>
+        <p class="text-gray-700 text-2xl text-center">I’m a motivated .NET Developer with a strong foundation in C#,
+            ASP.NET Core, and SQL Server.
+            I enjoy solving problems and building structured, maintainable applications. I’m constantly learning and
+            improving my skills to become a better software engineer.</p>
+        <br>
+    </div>
+
+
+    <div class="p-11">
+        <p class="text-center font-bold text-gray-700 text-3xl -mb-10">Skills</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 p-5">
+        
+        <div class="rounded-3xl overflow-hidden shadow-sm bg-white flex flex-col justify-center p-5">
+            <h1 class="font-bold text-center">Languages</h1>
+            <p class="text-center mt-2">C#, SQL, JavaScript</p>
+        </div>
+
+        
+        <div class="rounded-3xl overflow-hidden shadow-sm bg-white flex flex-col justify-center p-5">
+            <h1 class="font-bold text-center">Frameworks & APIs</h1>
+            <p class="text-center mt-2">ASP.NET Core (MVC & Web API), Entity Framework Core, LINQ, RESTful APIs</p>
+        </div>
+
+        
+        <div class="rounded-3xl overflow-hidden shadow-sm bg-white flex flex-col justify-center p-5">
+            <h1 class="font-bold text-center">Database</h1>
+            <p class="text-center mt-2">SQL Server, MySQL</p>
+        </div>
+
+        
+        <div class="rounded-3xl overflow-hidden shadow-sm bg-white flex flex-col justify-center p-5">
+            <h1 class="font-bold text-center">Tools</h1>
+            <p class="text-center mt-2">Visual Studio, Git & GitHub, VSCode, Azure</p>
+        </div>
+    </div>
+
+
+
+    <div class="p-11">
+        <p id="projects" class="text-center font-bold text-3xl text-gray-700">Projects</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 place-items-center gap-6 p-5">
+        <!-- Project 1 -->
+        <div class=" max-w-sm rounded-xl overflow-hidden shadow-sm">
+            <img src="Taskmanag.png" class="object-cover w-full h-48">
+            <div class="bg-white p-5">
+                <h1 class="font-bold mb-2">Project 1 – Task Management</h1>
+                <p class="text-sm">
+                    Create, update, and manage tasks with structured data handling.
+                </p>
+            </div>
+            <div class="bg-white p-2 text-center">
+                <button class="bg-orange-500 text-gray-700 border rounded-md p-3 font-semibold w-full hover:opacity-90">
+                    Details
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="max-w-sm rounded-xl overflow-hidden shadow-sm">
+            <img src="E-Store.jpg" class="object-cover w-full h-48">
+            <div class="bg-white p-5">
+                <h1 class="font-bold mb-2">Project 2 – E-Commerce Backend</h1>
+                <p class="text-sm">
+                    Manage products, users, and orders with secure data processing.
+                </p>
+            </div>
+            <div class="bg-white p-2 text-center">
+                <button class="bg-orange-500 text-gray-700 border rounded-md p-3 font-semibold w-full hover:opacity-90">
+                    Details
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="max-w-sm rounded-xl overflow-hidden shadow-sm">
+            <img src="Inventory Management System.png" class="object-cover w-full h-48">
+            <div class="bg-white p-5">
+                <h1 class="font-bold mb-2">Project 3 – Inventory Management</h1>
+                <p class="text-sm">
+                    Manage products, stock levels, and sales with role-based access and full CRUD functionality.
+                </p>
+            </div>
+            <div class="bg-white p-2 text-center">
+                <button class="bg-orange-500 text-gray-700 border rounded-md p-3 font-semibold w-full hover:opacity-90">
+                    Details
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="bg-orange-500 p-11 text-center">
+        <div class="">
+            <h1 id="contacts" class=" font-bold text-3xl text-gray-700 m-5">Glad to meet you!</h1>
+            <br>
+            <a href="mailto:hazem.a.eltahan@gmail.com"
+                class="bg-white text-gray-700 border rounded-md  font-semibold w-32 p-3 ">Email me</a>
+
+        </div>
+        <br>
+        <br>
+        <div class="flex justify-center gap-3">
+            <a href="https://facebook.com/" target="_blank">
+                <img src="facebook-icon.png" width="30">
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="instagram.png" width="30">
+            </a>
+
+            <a href="https://web.whatsapp.com/" target="_blank">
+                <img src="whatsapp.png" width="30">
+            </a>
+        </div>
+    </div>
+
+
+
+    <footer class="flex justify-between p-7 bg-black text-white">
+        <div>
+            <p>© 2025 Hazem-Eltahan. All rights reserved.</p>
+        </div>
+        <div class="flex">
+            <a target="_blank" class="p-3" href="https://www.linkedin.com/in/hazem-eltahan/">LinkedIn</a>
+            <a target="_blank" class="p-3" href="https://github.com/hazem-eltahan">GitHub</a>
+            <a class="p-3" href="#navbar">
+                <img src="up-arrow-icon.png" width="30">
+            </a>
+        </div>
+    </footer>
+</body>
+
+</html>
